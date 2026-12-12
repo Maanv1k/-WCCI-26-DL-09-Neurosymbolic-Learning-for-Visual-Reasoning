@@ -1,0 +1,261 @@
+[
+  {
+    "question": "Are there more big green things than large purple shiny cubes?",
+    "ground_truth": "yes",
+    "neurosymbolic_answer": "no",
+    "neurosymbolic_trace_q0": [
+      "scene",
+      "filter_size(large)",
+      "filter_color(green)",
+      "filter_color(purple)",
+      "exist"
+    ],
+    "paraphrases": [
+      "in this image, are there more big green things than large purple shiny cubes?",
+      "looking at the scene, are there more big green things than large purple shiny cubes?",
+      "based on the picture, are there more big green things than large purple shiny cubes?"
+    ],
+    "neurosymbolic_paraphrase_traces": [
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(green)",
+        "filter_color(purple)",
+        "exist"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(green)",
+        "filter_color(purple)",
+        "exist"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(green)",
+        "filter_color(purple)",
+        "exist"
+      ]
+    ],
+    "noisy_paraphrases": [
+      "in this image, are there more big green things than large purple glossy cubes?",
+      "looking at the scene, are there more big green things than big purple glossy cubes",
+      "based on the picture, are there more big green things than large purple glossy cubes?"
+    ],
+    "ablation_a_answer": "no",
+    "ablation_a_trace": [
+      "scene",
+      "filter_size(large)",
+      "filter_color(green)",
+      "filter_color(purple)",
+      "exist"
+    ]
+  },
+  {
+    "question": "How many other things are there of the same shape as the tiny cyan matte object?",
+    "ground_truth": "2",
+    "neurosymbolic_answer": "1",
+    "neurosymbolic_trace_q0": [
+      "scene",
+      "filter_color(cyan)",
+      "count"
+    ],
+    "paraphrases": [
+      "what is the number of other things are there of the same shape as the tiny cyan matte object?",
+      "count how many other things are there of the same shape as the tiny cyan matte object?",
+      "tell me how many other things are there of the same shape as the tiny cyan matte object?"
+    ],
+    "neurosymbolic_paraphrase_traces": [
+      [
+        "scene",
+        "filter_color(cyan)",
+        "count"
+      ],
+      [
+        "scene",
+        "filter_color(cyan)",
+        "count"
+      ],
+      [
+        "scene",
+        "filter_color(cyan)",
+        "count"
+      ]
+    ],
+    "noisy_paraphrases": [
+      "what is the number of other things are there of the same shape as the tiny cyan dull object?",
+      "count how many other things are there of the same shape as the tiny cyan dull object",
+      "tell me how many other things are there of the same shape as the tiny cyan dull object?"
+    ],
+    "ablation_a_answer": "1",
+    "ablation_a_trace": [
+      "scene",
+      "filter_color(cyan)",
+      "count"
+    ]
+  },
+  {
+    "question": "Is the color of the large sphere the same as the large matte cube?",
+    "ground_truth": "no",
+    "neurosymbolic_answer": "unknown",
+    "neurosymbolic_trace_q0": [
+      "scene",
+      "filter_size(large)",
+      "filter_shape(cube)",
+      "filter_shape(sphere)",
+      "query_color"
+    ],
+    "paraphrases": [
+      "in this image, is the color of the large sphere the same as the large matte cube?",
+      "looking at the scene, is the color of the large sphere the same as the large matte cube?",
+      "based on the picture, is the color of the large sphere the same as the large matte cube?"
+    ],
+    "neurosymbolic_paraphrase_traces": [
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_shape(cube)",
+        "filter_shape(sphere)",
+        "query_color"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_shape(cube)",
+        "filter_shape(sphere)",
+        "query_color"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_shape(cube)",
+        "filter_shape(sphere)",
+        "query_color"
+      ]
+    ],
+    "noisy_paraphrases": [
+      "in this image, is the color of the large sphere the same as the large matte block?",
+      "looking at the scene, is the color of the big ball the same as the large dull block",
+      "based on the picture, is the color of the large sphere the same as the large matte block?"
+    ],
+    "ablation_a_answer": "unknown",
+    "ablation_a_trace": [
+      "scene",
+      "filter_size(large)",
+      "filter_shape(cube)",
+      "filter_shape(sphere)",
+      "query_color"
+    ]
+  },
+  {
+    "question": "What material is the big object that is right of the brown cylinder and left of the large brown sphere?",
+    "ground_truth": "rubber",
+    "neurosymbolic_answer": "unknown",
+    "neurosymbolic_trace_q0": [
+      "scene",
+      "filter_size(large)",
+      "filter_color(brown)",
+      "filter_shape(sphere)",
+      "filter_shape(cylinder)",
+      "relate(right)",
+      "query_material"
+    ],
+    "paraphrases": [
+      "what material is the big object that is right of the brown cylinder and to the left of the large brown sphere?",
+      "what material is the big object that is right of the brown cylinder and on the left side of the large brown sphere?",
+      "what material is the big object that is right of the brown cylinder and positioned left of the large brown sphere?"
+    ],
+    "neurosymbolic_paraphrase_traces": [
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "filter_shape(cylinder)",
+        "relate(right)",
+        "query_material"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "filter_shape(cylinder)",
+        "relate(right)",
+        "query_material"
+      ],
+      [
+        "scene",
+        "filter_size(large)",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "filter_shape(cylinder)",
+        "relate(right)",
+        "query_material"
+      ]
+    ],
+    "noisy_paraphrases": [
+      "what material is the big object that is right of the brown cylinder and to the left of the large brown ball?",
+      "what material is the big object that is right of the brown can and on the left side of the big brown ball",
+      "what material is the big object that is right of the brown cylinder and positioned left of the large brown ball?"
+    ],
+    "ablation_a_answer": "unknown",
+    "ablation_a_trace": [
+      "scene",
+      "filter_size(large)",
+      "filter_color(brown)",
+      "filter_shape(sphere)",
+      "filter_shape(cylinder)",
+      "query_material"
+    ]
+  },
+  {
+    "question": "How big is the brown shiny sphere?",
+    "ground_truth": "large",
+    "neurosymbolic_answer": "yes",
+    "neurosymbolic_trace_q0": [
+      "scene",
+      "filter_color(brown)",
+      "filter_shape(sphere)",
+      "exist"
+    ],
+    "paraphrases": [
+      "in this image, how big is the brown shiny sphere?",
+      "looking at the scene, how big is the brown shiny sphere?",
+      "based on the picture, how big is the brown shiny sphere?"
+    ],
+    "neurosymbolic_paraphrase_traces": [
+      [
+        "scene",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "exist"
+      ],
+      [
+        "scene",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "exist"
+      ],
+      [
+        "scene",
+        "filter_color(brown)",
+        "filter_shape(sphere)",
+        "exist"
+      ]
+    ],
+    "noisy_paraphrases": [
+      "in this image, how big is the brown shiny ball?",
+      "looking at the scene, how big is the brown glossy ball",
+      "based on the picture, how big is the brown shiny ball?"
+    ],
+    "ablation_a_answer": "yes",
+    "ablation_a_trace": [
+      "scene",
+      "filter_color(brown)",
+      "filter_shape(sphere)",
+      "exist"
+    ]
+  }
+]

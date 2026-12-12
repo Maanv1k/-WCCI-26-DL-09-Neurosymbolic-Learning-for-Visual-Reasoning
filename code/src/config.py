@@ -52,4 +52,10 @@ def resolve_clevr_root(explicit_root: str | None = None) -> Path | None:
     for path in candidates:
         if path.exists() and (path / "questions").exists():
             return path
+
+    # Auto-discover any attached Kaggle dataset or notebook output under /kaggle/input
+    kaggle_input = Path("/kaggle/input")
+    if kaggle_input.exists():
+        for q_file in kaggle_input.rglob("CLEVR_train_questions.json"):
+            return q_file.parent.parent
     return None
