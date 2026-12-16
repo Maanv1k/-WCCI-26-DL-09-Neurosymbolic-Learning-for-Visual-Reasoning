@@ -36,6 +36,15 @@ class TestMetrics(unittest.TestCase):
     def test_compute_accuracy(self) -> None:
         self.assertAlmostEqual(compute_accuracy(["yes", "2", "red"], ["Yes", "2", "blue"]), 2 / 3)
 
+    def test_empty_inputs_edge_cases(self) -> None:
+        self.assertEqual(stepwise_similarity([], ["scene"]), 0.0)
+        self.assertEqual(compute_eslp(["scene"], []), 0.0)
+        self.assertEqual(compute_accuracy([], []), 0.0)
+        self.assertEqual(
+            summarize_scores([]),
+            {"mean": 0.0, "variance": 0.0, "std": 0.0, "min": 0.0, "max": 0.0, "count": 0},
+        )
+
 
 class TestParaphraserAndNeurosymbolic(unittest.TestCase):
     def setUp(self) -> None:
